@@ -1,0 +1,33 @@
+# Basic Information
+
+All the raw data of a game is submitted to the engine via entities. The engine has custom defined entities which are the used in different systems and may contain some functionalities. Users are to inherit from these basic entities to create their own complex entities with their own behavior controlled explicitly. User defined entities are not processed directly, thus the user is responsible of submitting them preferably via the `onInitializeEntities()` method in the game module. <br />
+Entities are tied to the game world and uses an Entity-Component-System like structure to store them. The systems which use these entities contain a pointer to all the entity data and since their in arrays with their own type, the whole process of initializing, updating and terminating is made cache friendly (upto some extent). 
+
+## Example
+<pre><code>
+#include "GameLibrary/Entities/StaticModelEntity.h"
+#include "GameLibrary/Entities/AudioControllerEntity.h"
+#include "GameLibrary/Entities/PhysicalEntity.h"
+
+class ExampleEntity final : 
+    public Dynamik::DMKStaticModelEntity,        // Stores information about one single static model.
+    public Dynamik::DMKAudioControllerEntity,    // Stores information about an audio controller.
+    public Dynamik::DMKPhysicalEntity            // Stores information about the physical characteristics. Provides an interface for collision callbacks.
+{
+public:
+    ExampleEntity() = default;
+    ~ExampleEntity() = default;
+    
+    /* User defined method to initialize the entity. */
+    void initialize() {}
+    
+    /* User defined method to update the entity. */
+    void update(const F32 timeStep) {}
+
+    /* User defined method to terminate the entity. */
+    void terminate() {}
+
+    /* Inherited from the Physical Entity class and is a collision callback. */
+    virtual void onCollition(PCollisionProperties cProperties, DMKPhysicalEntity* pCollidedEntity) override final {}
+};
+</code><pre>
