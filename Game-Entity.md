@@ -34,7 +34,7 @@ public:
     /* Inherited from the Physical Entity class and is a collision callback. */
     virtual void onCollition(PCollisionProperties cProperties, DMKPhysicalEntity* pCollidedEntity) override final {}
 };
-</code><pre>
+</code></pre>
 
 ### Related
 - [Player Entity](https://github.com/DhirajWishal/DynamikEngine/wiki/Player-Entity)
