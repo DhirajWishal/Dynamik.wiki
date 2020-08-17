@@ -7,6 +7,9 @@ Entities are tied to the game world and uses an Entity-Component-System like str
 Some entities support instancing. This is the concept of adding multiple copies of the same object without copying the entity data over and over again. Instead a simple structure will be created containing some information about the parent entity and the instance. Example: The static entity is allowed to have instances. In this, the instance contains a name, position, rotation, scale and a pointer to the parent entity. <br />
 The parent can alter all the information about all the instances but instances can only alter its own data. It cannot change the parent's data.
 
+To avoid compile time  ambiguity errors, we recommend using the scope resolution operator ("::") to access the required inherited object's method or data. For example: ` void callParentHello() { Parent::callHello(); }`. <br />
+To further improve this scenario, virtual methods contain the object's name at the end of the method name. For example: ` virtual void onInitializePlayer() {} `. In this case, the entity name is "**Player**".
+
 ## Example
 <pre><code>
 #include "GameLibrary/Entities/StaticModelEntity.h"
@@ -32,7 +35,7 @@ public:
     void terminate() {}
 
     /* Inherited from the Physical Entity class and is a collision callback. */
-    virtual void onCollition(PCollisionProperties cProperties, DMKPhysicalEntity* pCollidedEntity) override final {}
+    virtual void onCollitionPhysical(PCollisionProperties cProperties, DMKPhysicalEntity* pCollidedEntity) override final {}
 };
 </code></pre>
 
