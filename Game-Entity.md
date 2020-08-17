@@ -1,6 +1,6 @@
 # Basic Information
 
-All the raw data of a game is submitted to the engine via entities. The engine has custom defined entities which are the used in different systems and may contain some functionalities. Users are to inherit from these basic entities to create their own complex entities with their own behavior controlled explicitly. User defined entities are not processed directly, thus the user is responsible of submitting them preferably via the `onInitializeEntities()` method in the game module. <br />
+All the raw data of a game is submitted to the engine via entities. The engine has custom defined entities which are the used in different systems and may contain some functionalities. Users are to inherit from these basic entities to create their own complex entities with their own behavior controlled explicitly. User defined entities are not processed directly, thus the user is responsible of submitting them preferably via the `onInitializeEntities()` method in the `DMKGameWorld`. <br />
 Entities are tied to the game world and uses an Entity-Component-System like structure to store them. The systems which use these entities contain a pointer to all the entity data and since their in arrays with their own type, the whole process of initializing, updating and terminating is made cache friendly (up to some extent). 
 
 
