@@ -19,7 +19,7 @@ This object is considered as one game match (example: Capture the flag, Search a
 |`const F32`|`const F32 getScore() const`|NONE|Get the current score of the game.|
 
 ## Example
-<pre><code>
+```cpp
 #include "GameLibrary/GameModule.h"
 
 class ExampleModule final : public Dynamik::DMKGameModule {
@@ -30,4 +30,4 @@ public:
     virtual void onInitialize() override final {}
     virtual void onUpdate(const DMKEventPool* pEventPool) override final {}
 };
-</code></pre>
+```
