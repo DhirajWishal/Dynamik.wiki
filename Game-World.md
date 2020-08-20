@@ -4,7 +4,7 @@ The game world holds information about one game world/ map. All of the data in t
 All the entity initialization are done in this object. Some helper methods are provided to facilitate this process.
 
 ## Example
-<pre><code>
+```cpp
 #include "GameLibrary/GameWorld.h"
 
 class ExampleWorld final : public Dynamik::DMKGameWorld {
@@ -16,4 +16,4 @@ public:
     virtual void onInitializeEntities() override final {}
     virtual void onUpdate(const F32 timeStep) override final {}
 };
-</code></pre>
+```
