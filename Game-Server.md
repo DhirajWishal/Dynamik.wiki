@@ -23,7 +23,7 @@ This object is responsible of initializing the game code, submitting system list
 |`DMKWindowHandle*`|`DMKWindowHandle* getCurrentWindowHandle() const`|NONE|Get the current window handle.|
 
 ## Example
-<pre><code>
+```cpp
 #include "GameServer.h"
 
 class ExampleServer final : public Dynamik::DMKGameServer {
@@ -39,7 +39,7 @@ public:
 
 // Setup entry point
 DMK_SETUP_SERVER(ExampleServer)
-</code></pre>
+```
 
 ## Related
 - [Game Module](https://github.com/DhirajWishal/DynamikEngine/wiki/Game-Module)
