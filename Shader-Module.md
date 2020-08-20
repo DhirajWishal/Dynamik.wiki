@@ -4,7 +4,7 @@ The engine stores shader information in objects named `DMKShaderModule`. When cr
 Uniform Buffers are attached to the shaders itself. This means that all the mesh objects bound to a single shader module will contain only one uniform buffer per mesh which is common to all. By using tools, users can compile shaders from one language to another at runtime (currently supports SPIR-V to GLSL and GLSL to SPIR-V).
 
 ## Example
-<pre><code>
+```cpp
 #include "Core/Objects/Resources/ShaderModule.h"
 
 ...
@@ -20,7 +20,7 @@ Uniform Buffers are attached to the shaders itself. This means that all the mesh
     
     vShader.addUniform(uniformVS);
 }
-</code></pre>
+```
 
 ### Related
 - [Uniform Buffer](https://github.com/DhirajWishal/DynamikEngine/wiki/Uniform-Buffer)
