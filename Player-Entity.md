@@ -9,7 +9,7 @@ This entity also contains a camera module by default which can be defined extern
 This entity does not support instancing on its own.
 
 ## Example
-<pre><code>
+```cpp
 #include "GameLibrary/Entities/PlayerEntity.h"
 #include "GameLibrary/Entities/AnimatedModelEntity.h"
 #include "GameLibrary/Entities/PhysicalEntity.h"
@@ -29,4 +29,4 @@ public:
     /* Inherited from the Physical Entity class and is a collision callback. */
     virtual void onCollition(PCollisionProperties cProperties, DMKPhysicalEntity* pCollidedEntity) override final {}
 };
-</code></pre>
+```
