@@ -7,7 +7,7 @@ Users are allowed to add data via an array but the vertex buffer needs to be ini
 Data can be retrieved by providing the index of the vertex. The method internally calculates the offset using the vertex layout and returns the pointer to it. 
 
 ## Example
-<pre><code>
+```cpp
 #include "Core/Objects/Resources/VertexBuffer.h"
 
 ...
@@ -22,4 +22,4 @@ vBuffer.initialize(vertexCount);
     ARRAY<F32> vertexData = { ... };
     vBuffer.setData(vertexData.data());
 }
-</code></pre>
+```
