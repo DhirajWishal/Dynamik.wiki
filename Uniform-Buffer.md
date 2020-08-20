@@ -7,7 +7,7 @@ Uniform buffers supports attributes. Which mean that users can define attributes
 All uniform buffers must be initialized prior to submitting them to a shader module.
 
 ## Example
-<pre><code>
+```cpp
 #include "Core/Objects/Resources/UniformBuffer.h"
 
 ...
@@ -20,4 +20,4 @@ All uniform buffers must be initialized prior to submitting them to a shader mod
     uniformBuffer.addAttribute(TEXT("Projection"), sizeof(Dynamik::Matrix4F));
     uniformBuffer.initialize();
 }
-</code></pre>
+```
