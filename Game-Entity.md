@@ -11,7 +11,7 @@ To avoid compile time  ambiguity errors, we recommend using the scope resolution
 To further improve this scenario, virtual methods contain the object's name at the end of the method name. For example: ` virtual void onInitializePlayer() {} `. In this case, the entity name is "**Player**".
 
 ## Example
-<pre><code>
+```cpp
 #include "GameLibrary/Entities/StaticModelEntity.h"
 #include "GameLibrary/Entities/AudioControllerEntity.h"
 #include "GameLibrary/Entities/PhysicalEntity.h"
@@ -37,7 +37,7 @@ public:
     /* Inherited from the Physical Entity class and is a collision callback. */
     virtual void onCollitionPhysical(PCollisionProperties cProperties, DMKPhysicalEntity* pCollidedEntity) override final {}
 };
-</code></pre>
+```
 
 ### Related
 - [Player Entity](https://github.com/DhirajWishal/DynamikEngine/wiki/Player-Entity)
