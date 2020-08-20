@@ -5,7 +5,7 @@ The index buffer is a custom designed structure which is dynamically re sizable 
 Users are able to alter the size of the index but for now it is only allowed if the buffer is not initialized.
 
 ## Example
-<pre><code>
+```cpp
 #include "Core/Objects/Resources/IndexBuffer.h"
 
 ...
@@ -19,4 +19,4 @@ Users are able to alter the size of the index but for now it is only allowed if 
     iBuffer.initialize(indexData.size());
     iBuffer.setData(indexData.data());
 }
-</code></pre>
+```
