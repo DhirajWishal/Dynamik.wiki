@@ -1,23 +1,22 @@
-# Developer Guide
 Developers who are developing the Dynamik Engine must follow a strict set of rules to keep the code base clean and readable for new and current members of the Dynamik Engine community. 
 **These conditions only apply to the engine developers. Client applications are not bounded by the majority of the rules stated here.**
 
 ##### Note: Most of the standards here are applied in the new architecture and might not be present in the current release.
 
 ### Table of content.
-- [Setting up Visual Studio.](doc:developer-guide#section-setting-up-visual-studio)
-  - [Generating project files.](doc:developer-guide#section-generating-project-files)
-  - [Project system.](doc:developer-guide#section-project-system)
-- [Commenting.](doc:developer-guide#section-commenting)
-  - [Function, Class or Variable definition.](doc:developer-guide#section-function-class-or-variable-definition)
-  - [Comment explaining a step or a function in a definition.](doc:developer-guide#section-comment-explaining-a-step-or-a-function-in-a-definition)
-- [Functions/ Methods.](doc:developer-guide#section-function--methods)
-- [Class/ Structs](doc:developer-guide#section-class-structs)
-- [Variables](doc:developer-guide#section-variables)
-   - [Global Variables.](doc:developer-guide#section-global-variables)
-   - [Local Variables.](doc:developer-guide#section-local-variables)
-   - [Function/ Method parameters](doc:developer-guide#section-function-method-parameters)
-- [Namespace.](doc:developer-guide#section-namespace)
+- [Setting up Visual Studio.](#section-setting-up-visual-studio)
+  - [Generating project files.](#section-generating-project-files)
+  - [Project system.](#section-project-system)
+- [Commenting.](#section-commenting)
+  - [Function, Class or Variable definition.](#section-function-class-or-variable-definition)
+  - [Comment explaining a step or a function in a definition.](#section-comment-explaining-a-step-or-a-function-in-a-definition)
+- [Functions/ Methods.](#section-function--methods)
+- [Class/ Structs](#section-class-structs)
+- [Variables](#section-variables)
+   - [Global Variables.](#section-global-variables)
+   - [Local Variables.](#section-local-variables)
+   - [Function/ Method parameters](#section-function-method-parameters)
+- [Namespace.](#section-namespace)
 
 ## Setting up Visual Studio.
 We highly recommend using Visual Studio 2019 to build and develop Dynamik Engine and also to build application upon. 
