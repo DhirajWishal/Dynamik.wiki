@@ -4,19 +4,19 @@ Developers who are developing the Dynamik Engine must follow a strict set of rul
 ##### Note: Most of the standards here are applied in the new architecture and might not be present in the current release.
 
 ### Table of content.
-- [Setting up Visual Studio.](#section-setting-up-visual-studio)
-  - [Generating project files.](#section-generating-project-files)
-  - [Project system.](#section-project-system)
-- [Commenting.](#section-commenting)
-  - [Function, Class or Variable definition.](#section-function-class-or-variable-definition)
-  - [Comment explaining a step or a function in a definition.](#section-comment-explaining-a-step-or-a-function-in-a-definition)
-- [Functions/ Methods.](#section-function--methods)
-- [Class/ Structs](#section-class-structs)
-- [Variables](#section-variables)
-   - [Global Variables.](#section-global-variables)
-   - [Local Variables.](#section-local-variables)
-   - [Function/ Method parameters](#section-function-method-parameters)
-- [Namespace.](#section-namespace)
+- [Setting up Visual Studio.](#setting-up-visual-studio)
+  - [Generating project files.](#generating-project-files)
+  - [Project system.](#project-system)
+- [Commenting.](#commenting)
+  - [Function, Class or Variable definition.](#function-class-or-variable-definition)
+  - [Comment explaining a step or a function in a definition.](#comment-explaining-a-step-or-a-function-in-a-definition)
+- [Functions/ Methods.](#function--methods)
+- [Class/ Structs](#class-structs)
+- [Variables](#variables)
+   - [Global Variables.](#global-variables)
+   - [Local Variables.](#local-variables)
+   - [Function/ Method parameters](#function-method-parameters)
+- [Namespace.](#namespace)
 
 ## Setting up Visual Studio.
 We highly recommend using Visual Studio 2019 to build and develop Dynamik Engine and also to build application upon. 
