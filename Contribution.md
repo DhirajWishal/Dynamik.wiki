@@ -1,4 +1,3 @@
-# Contribution Notice
 Dynamik cannot be perfected by one night! We could always use help from the community which the engine is build upon on. Without the help from the community, the engine will be a hollow piece of stinking project! 😋
 
 ## How can we contribute to Dynamik? 🤔
