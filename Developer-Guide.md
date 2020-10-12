@@ -1,3 +1,4 @@
+
 Developers who are developing the Dynamik Engine must follow a strict set of rules to keep the code base clean and readable for new and current members of the Dynamik Engine community. 
 **These conditions only apply to the engine developers. Client applications are not bounded by the majority of the rules stated here.**
 
@@ -146,15 +147,6 @@ class Object {};
 In the engine, structs are usually used as PODs (Plain Old Data). These can be initialized but usually does not contain any functionalities. Typically structs are used to store data or used as initializers or descriptors.
 Classes are used for objects which contains methods and are inheritable. 
 
-Usually objects and structs contain the first character of the module to keep them organized. For modules starting with the same character, the following style may be applied.
-```c++
-// Graphics Core module.
-class GObject {};
-
-// Graphics Engine module.
-class GEUtility {};
-```
-
 ## Variables.
 Variables can be categorized into to 3 main types,
 - Global variables.
@@ -239,37 +231,62 @@ void Function(int x, bool bIstrue) {}
 ```
 
 ## Namespace.
-The engine uses one main namespace to contain all of its objects, functions and structures. 
-```c++
-namespace DMK
-{
-	/**
-	 * Global integer variable.
-	 */
-	int GlobalVar = 10;
-	
-	/**
-	 * A random object.
-	 */
-	class Object {};
-}
-```
-
-The engine may use internal or unnamed namespaces to keep internal and objects and functions which are not exposed to the users clean and readable.
+The engine uses a hierarchy of namespaces to keep the modules and the code base organized. All the engine content is under the `DMK` namespace also known as the root namespace. 
+Inside the root namespace, modules contain their own namespace to keep the content modular and readable.
 ```c++
 // Root namespace.
 namespace DMK
 {
-	// Unnamed namespace
-	namespace
+	// Graphics Core module.
+	namespace GraphicsCore 
 	{
-		int HelloThere = 1;
+		/**
+		 * Graphics backend object. 
+		 */
+		class Backend {};
 	}
 
-	// Internal namespace.
-	namespace _Helper
+	// Graphics Engine module.
+	namespace GraphicsEngine
 	{
-		int ItsDynamik = 2;
+		/**
+		 *  Graphics engine object.
+		 */
+		class Engine {};
+	}
+
+	// Audio Core module.
+	namespace AudioCore 
+	{
+		/**
+		 * Audio backend object.
+		 */
+		class Backend {};
+	}
+}
+```
+
+The engine also contains internal and unnamed namespaces. These namespaces are placed to contain objects and functions which is not exposed to the users. 
+```c++
+// Root namespace.
+namespace DMK
+{
+	// Unnamed namespace.
+	namespace
+	{
+		/**
+		 * Integer inside an unnamed namespace.
+		 */
+		int UnnamedVariable = 0;
+	}
+	
+	// Internal namespace.
+	namespace _Internal 
+	{
+		/**
+		 * Integer inside an internal namespace.
+		 */
+		int _InternalVariable = 0;
 	}
 }
 ```
