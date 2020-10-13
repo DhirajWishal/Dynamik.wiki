@@ -40,17 +40,30 @@ After successfully cloning the engine, run the `GenerateProjects.bat` file. This
 If an error has occurred, make sure that the above steps are done correctly. If the error still arises, ask for help in the official [Discord Server](https://discord.gg/Tw5pQns). 
 
 ### Project system.
-The engine is made up of a 4 main project types.
-1. Modules (Runtime).
-2. Studio.
-3. Tests.
-4. Tools.
+The engine is made up of a 7 main project types.
+1. Assets.
+2. Core.
+3. Engine.
+4. Studio.
+5. Server.
+6. Tests.
+7. Tools.
 
-#### Modules.
-The modules are the core components of the engine and are used also by the studio. These are the main core components responsible for carrying out individual or collective and complex tasks. Usually modules are independent and only depend on the core module of the category. But some modules require multiple modules to handle tasks. All these are available under the `Modules` virtual folder. Almost all of the modules are static library files (*.lib).
+#### Assets.
+The main assets the engine uses. These assets consists of Shaders, Textures, Models and other files.
+
+#### Core.
+The core (also known as runtime) components of the engine and are used also by the studio. These are the main core components responsible for carrying out individual or collective and complex tasks. Usually modules are independent and only depend on the core module of the category. But some modules require multiple modules to handle tasks. All these are available under the `Modules` virtual folder. Almost all of the modules are static library files (*.lib).
+
+#### Engine.
+The engine contains the high level engine APIs. By default the engine is made up of multiple modules which provide a low level API. This module abstracts out the low level API to provide a simple game development API. <br />
+This module loads all the modules in the runtime and can be quite heavy and could be bloated (depending on your application).
 
 #### Studio.
 The studio is the main level editor of the engine. The concept of Dynamik is to provide a easy, powerful and robust systems to build game applications (which isn't strictly limited to games). This means that the studio will not support any tools to edit actual assets. What it does it manage AI, Edit the world state, Tools to debug the engine, and provide tools to analyze the game application. For this the studio uses different modules. The main module is the `Application` and it is a console application and contains the entry point to the studio. Almost all the modules are static library files.
+
+#### Server.
+The server provides APIs to use Dynamik as a server. This basically contains the Network, Graphics, Audio and Physics modules.
 
 #### Tests.
 Tests are mostly console applications and is designed to test one or more modules at once. The project `Benchmark` is the recommended to test out the engine capabilities and as a tutorial for new members of the community (additional tutorials will be added). We highly recommend building and running the `Benchmark` project as the first application.
